@@ -57,12 +57,12 @@ hold.
 ## Index
 
 <!--SUMMARY:START-->
-25 repositories across 7 of 7 domains. Open a domain, then open a repository — the second level is where the evidence is. Repository names link straight to the code.
+26 repositories across 7 of 7 domains. Open a domain, then open a repository — the second level is where the evidence is. Repository names link straight to the code.
 <!--SUMMARY:END-->
 
 <!--INDEX:START-->
 <details id="domain-assurance">
-<summary><b>ASSURANCE</b> &nbsp;<sub>iso 27001 / isms / controls / evidence &nbsp;—&nbsp; 6 repositories</sub></summary>
+<summary><b>ASSURANCE</b> &nbsp;<sub>iso 27001 / isms / controls / evidence &nbsp;—&nbsp; 7 repositories</sub></summary>
 <a id="d-assurance"></a>
 
 <details id="repo-securebridge-assurance">
@@ -153,12 +153,26 @@ EU Cyber Resilience Act Article 14 reportability and Clock of Record: evidence-b
 
 </details>
 
+<details id="repo-latticezero-assurance">
+<summary>&nbsp;<b><a href="https://github.com/het-P301204/LatticeZero">LatticeZero</a></b></summary>
+<a id="r-latticezero"></a>
+
+Post-quantum security, measured — not imagined. Open-source PQC lab: real ML-KEM, ML-DSA and SLH-DSA operations, hybrid TLS 1.3 handshakes, benchmarks and a quantum-readiness scanner.
+
+| | |
+| :-- | :-- |
+| **Stack** | `TypeScript` `Python` `CSS` |
+| **Evidence** | CI |
+| **Also in** | [ENGINEERING](#user-content-r-latticezero-engineering) |
+
+</details>
+
 <sub>What I am chasing here: the smallest honest evidence set that proves a control operates.</sub>
 
 </details>
 
 <details id="domain-engineering">
-<summary><b>ENGINEERING</b> &nbsp;<sub>tooling / automation / pipelines &nbsp;—&nbsp; 4 repositories</sub></summary>
+<summary><b>ENGINEERING</b> &nbsp;<sub>tooling / automation / pipelines &nbsp;—&nbsp; 5 repositories</sub></summary>
 <a id="d-engineering"></a>
 
 <details id="repo-aegislens-engineering">
@@ -217,6 +231,20 @@ Recovery-plan feasibility checker: models disaster recovery as a dependency grap
 | | |
 | :-- | :-- |
 | **Stack** | `TypeScript` `JavaScript` `CSS` |
+
+</details>
+
+<details id="repo-latticezero-engineering">
+<summary>&nbsp;<b><a href="https://github.com/het-P301204/LatticeZero">LatticeZero</a></b></summary>
+<a id="r-latticezero-engineering"></a>
+
+Post-quantum security, measured — not imagined. Open-source PQC lab: real ML-KEM, ML-DSA and SLH-DSA operations, hybrid TLS 1.3 handshakes, benchmarks and a quantum-readiness scanner.
+
+| | |
+| :-- | :-- |
+| **Stack** | `TypeScript` `Python` `CSS` |
+| **Evidence** | CI |
+| **Also in** | [ASSURANCE](#user-content-r-latticezero) |
 
 </details>
 
@@ -689,11 +717,11 @@ done.
 **Latest commits across every repository**
 
 <!--ACTIVITY:START-->
-- `0bf5fe0` **[NEXUS](https://github.com/het-P301204/NEXUS)** — Static read-only demo on GitHub Pages <sub>31d ago</sub>
-- `d8a681e` **[AegisLens](https://github.com/het-P301204/AegisLens-security-workbench)** — Add a read-only static demo published to GitHub Pages <sub>31d ago</sub>
-- `20ad126` **[SecureBridge](https://github.com/het-P301204/SecureBridge-ISMS-360)** — Publish the Integrated ISMS Command Center to GitHub Pages <sub>31d ago</sub>
-- `f0fc3b7` **[parallax](https://github.com/het-P301204/parallax)** — ci: publish the browser app to GitHub Pages and link it from the README <sub>31d ago</sub>
-- `467381a` **[touchstone](https://github.com/het-P301204/touchstone)** — fix: address CodeQL findings <sub>62d ago</sub>
+- `3f1138c` **[LatticeZero](https://github.com/het-P301204/LatticeZero)** — Fix TLS lab crash at startup in its container <sub>just now</sub>
+- `5186c2b` **[LatticeZero](https://github.com/het-P301204/LatticeZero)** — Fix web Docker image build when public/ is empty <sub>just now</sub>
+- `097197b` **[LatticeZero](https://github.com/het-P301204/LatticeZero)** — LatticeZero 0.1.0: post-quantum cryptography lab, hybrid TLS lab and rea <sub>1h ago</sub>
+- `0bf5fe0` **[NEXUS](https://github.com/het-P301204/NEXUS)** — Static read-only demo on GitHub Pages <sub>32d ago</sub>
+- `d8a681e` **[AegisLens](https://github.com/het-P301204/AegisLens-security-workbench)** — Add a read-only static demo published to GitHub Pages <sub>32d ago</sub>
 <!--ACTIVITY:END-->
 
 **The queue.** Anyone can add to it — the

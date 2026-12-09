@@ -717,11 +717,11 @@ done.
 **Latest commits across every repository**
 
 <!--ACTIVITY:START-->
-- `3f1138c` **[LatticeZero](https://github.com/het-P301204/LatticeZero)** — Fix TLS lab crash at startup in its container <sub>just now</sub>
-- `5186c2b` **[LatticeZero](https://github.com/het-P301204/LatticeZero)** — Fix web Docker image build when public/ is empty <sub>just now</sub>
-- `097197b` **[LatticeZero](https://github.com/het-P301204/LatticeZero)** — LatticeZero 0.1.0: post-quantum cryptography lab, hybrid TLS lab and rea <sub>1h ago</sub>
-- `0bf5fe0` **[NEXUS](https://github.com/het-P301204/NEXUS)** — Static read-only demo on GitHub Pages <sub>32d ago</sub>
-- `d8a681e` **[AegisLens](https://github.com/het-P301204/AegisLens-security-workbench)** — Add a read-only static demo published to GitHub Pages <sub>32d ago</sub>
+- `3f1138c` **[LatticeZero](https://github.com/het-P301204/LatticeZero)** — Fix TLS lab crash at startup in its container <sub>21h ago</sub>
+- `5186c2b` **[LatticeZero](https://github.com/het-P301204/LatticeZero)** — Fix web Docker image build when public/ is empty <sub>21h ago</sub>
+- `097197b` **[LatticeZero](https://github.com/het-P301204/LatticeZero)** — LatticeZero 0.1.0: post-quantum cryptography lab, hybrid TLS lab and rea <sub>22h ago</sub>
+- `0bf5fe0` **[NEXUS](https://github.com/het-P301204/NEXUS)** — Static read-only demo on GitHub Pages <sub>33d ago</sub>
+- `d8a681e` **[AegisLens](https://github.com/het-P301204/AegisLens-security-workbench)** — Add a read-only static demo published to GitHub Pages <sub>33d ago</sub>
 <!--ACTIVITY:END-->
 
 **The queue.** Anyone can add to it — the

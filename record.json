@@ -530,7 +530,7 @@
       ]
     },
     {
-      "date": "08.12.2026",
+      "date": "09.12.2026",
       "short": "",
       "domains": [],
       "open": true
@@ -627,10 +627,10 @@
   "testTotal": 4931,
   "slots": 28,
   "lastPush": {
-    "repo": "LatticeZero",
+    "repo": "touchstone",
     "date": "08.12.2026"
   },
-  "synced": "2026-12-08",
+  "synced": "2026-12-09",
   "window": 28,
   "mobilePerDomain": 3
 }

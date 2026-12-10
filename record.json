@@ -531,6 +531,14 @@
     },
     {
       "date": "09.12.2026",
+      "short": "ProtocolX",
+      "repo": "ProtocolX",
+      "domains": [
+        "assurance"
+      ]
+    },
+    {
+      "date": "10.12.2026",
       "short": "",
       "domains": [],
       "open": true
@@ -539,19 +547,19 @@
   "stack": [
     {
       "name": "TypeScript",
-      "pct": 75.6
+      "pct": 74.2
     },
     {
       "name": "Python",
-      "pct": 19.3
+      "pct": 18.3
+    },
+    {
+      "name": "Go",
+      "pct": 2.6
     },
     {
       "name": "HTML",
-      "pct": 2.4
-    },
-    {
-      "name": "JavaScript",
-      "pct": 1.1
+      "pct": 2.2
     },
     {
       "name": "CSS",
@@ -625,12 +633,12 @@
     }
   ],
   "testTotal": 4931,
-  "slots": 28,
+  "slots": 29,
   "lastPush": {
-    "repo": "touchstone",
-    "date": "08.12.2026"
+    "repo": "ProtocolX",
+    "date": "09.12.2026"
   },
-  "synced": "2026-12-09",
+  "synced": "2026-12-10",
   "window": 28,
   "mobilePerDomain": 3
 }

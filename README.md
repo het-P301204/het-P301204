@@ -57,12 +57,12 @@ hold.
 ## Index
 
 <!--SUMMARY:START-->
-26 repositories across 7 of 7 domains. Open a domain, then open a repository — the second level is where the evidence is. Repository names link straight to the code.
+27 repositories across 7 of 7 domains. Open a domain, then open a repository — the second level is where the evidence is. Repository names link straight to the code.
 <!--SUMMARY:END-->
 
 <!--INDEX:START-->
 <details id="domain-assurance">
-<summary><b>ASSURANCE</b> &nbsp;<sub>iso 27001 / isms / controls / evidence &nbsp;—&nbsp; 7 repositories</sub></summary>
+<summary><b>ASSURANCE</b> &nbsp;<sub>iso 27001 / isms / controls / evidence &nbsp;—&nbsp; 8 repositories</sub></summary>
 <a id="d-assurance"></a>
 
 <details id="repo-securebridge-assurance">
@@ -164,6 +164,19 @@ Post-quantum security, measured — not imagined. Open-source PQC lab: real ML-K
 | **Stack** | `TypeScript` `Python` `CSS` |
 | **Evidence** | CI |
 | **Also in** | [ENGINEERING](#user-content-r-latticezero-engineering) |
+
+</details>
+
+<details id="repo-protocolx-assurance">
+<summary>&nbsp;<b><a href="https://github.com/het-P301204/ProtocolX">ProtocolX</a></b></summary>
+<a id="r-protocolx"></a>
+
+ProtocolX — Engineering the Next Internet. Open-source lab for TLS 1.3, QUIC, HTTP/3, ECH, encrypted DNS and hybrid post-quantum key exchange: real connections, replayable handshakes, netem impairment and honest benchmarks.
+
+| | |
+| :-- | :-- |
+| **Stack** | `Go` `TypeScript` `Dockerfile` |
+| **Evidence** | CI |
 
 </details>
 
@@ -717,11 +730,11 @@ done.
 **Latest commits across every repository**
 
 <!--ACTIVITY:START-->
-- `3f1138c` **[LatticeZero](https://github.com/het-P301204/LatticeZero)** — Fix TLS lab crash at startup in its container <sub>yesterday</sub>
-- `5186c2b` **[LatticeZero](https://github.com/het-P301204/LatticeZero)** — Fix web Docker image build when public/ is empty <sub>yesterday</sub>
-- `097197b` **[LatticeZero](https://github.com/het-P301204/LatticeZero)** — LatticeZero 0.1.0: post-quantum cryptography lab, hybrid TLS lab and rea <sub>yesterday</sub>
-- `0bf5fe0` **[NEXUS](https://github.com/het-P301204/NEXUS)** — Static read-only demo on GitHub Pages <sub>34d ago</sub>
-- `d8a681e` **[AegisLens](https://github.com/het-P301204/AegisLens-security-workbench)** — Add a read-only static demo published to GitHub Pages <sub>34d ago</sub>
+- `ecae4d9` **[ProtocolX](https://github.com/het-P301204/ProtocolX)** — Fix the two failing CI checks: compose override and gitleaks <sub>yesterday</sub>
+- `09f5805` **[ProtocolX](https://github.com/het-P301204/ProtocolX)** — Restore the executable bit on deploy/lab/smoke.sh <sub>yesterday</sub>
+- `b1f3860` **[ProtocolX](https://github.com/het-P301204/ProtocolX)** — ProtocolX 1.0.0: open-source TLS 1.3, QUIC, HTTP/3, ECH and encrypted DN <sub>yesterday</sub>
+- `3f1138c` **[LatticeZero](https://github.com/het-P301204/LatticeZero)** — Fix TLS lab crash at startup in its container <sub>2d ago</sub>
+- `5186c2b` **[LatticeZero](https://github.com/het-P301204/LatticeZero)** — Fix web Docker image build when public/ is empty <sub>2d ago</sub>
 <!--ACTIVITY:END-->
 
 **The queue.** Anyone can add to it — the

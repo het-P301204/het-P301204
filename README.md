@@ -733,8 +733,8 @@ done.
 - `ecae4d9` **[ProtocolX](https://github.com/het-P301204/ProtocolX)** — Fix the two failing CI checks: compose override and gitleaks <sub>2d ago</sub>
 - `09f5805` **[ProtocolX](https://github.com/het-P301204/ProtocolX)** — Restore the executable bit on deploy/lab/smoke.sh <sub>2d ago</sub>
 - `b1f3860` **[ProtocolX](https://github.com/het-P301204/ProtocolX)** — ProtocolX 1.0.0: open-source TLS 1.3, QUIC, HTTP/3, ECH and encrypted DN <sub>2d ago</sub>
-- `3f1138c` **[LatticeZero](https://github.com/het-P301204/LatticeZero)** — Fix TLS lab crash at startup in its container <sub>3d ago</sub>
-- `5186c2b` **[LatticeZero](https://github.com/het-P301204/LatticeZero)** — Fix web Docker image build when public/ is empty <sub>3d ago</sub>
+- `3f1138c` **[LatticeZero](https://github.com/het-P301204/LatticeZero)** — Fix TLS lab crash at startup in its container <sub>4d ago</sub>
+- `5186c2b` **[LatticeZero](https://github.com/het-P301204/LatticeZero)** — Fix web Docker image build when public/ is empty <sub>4d ago</sub>
 <!--ACTIVITY:END-->
 
 **The queue.** Anyone can add to it — the

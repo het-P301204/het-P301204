@@ -538,7 +538,7 @@
       ]
     },
     {
-      "date": "11.12.2026",
+      "date": "12.12.2026",
       "short": "",
       "domains": [],
       "open": true
@@ -635,10 +635,10 @@
   "testTotal": 4931,
   "slots": 29,
   "lastPush": {
-    "repo": "ProtocolX",
-    "date": "09.12.2026"
+    "repo": "regent",
+    "date": "12.12.2026"
   },
-  "synced": "2026-12-11",
+  "synced": "2026-12-12",
   "window": 28,
   "mobilePerDomain": 3
 }

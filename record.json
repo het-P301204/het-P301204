@@ -538,7 +538,7 @@
       ]
     },
     {
-      "date": "13.12.2026",
+      "date": "14.12.2026",
       "short": "",
       "domains": [],
       "open": true
@@ -638,7 +638,7 @@
     "repo": "interlock",
     "date": "13.12.2026"
   },
-  "synced": "2026-12-13",
+  "synced": "2026-12-14",
   "window": 28,
   "mobilePerDomain": 3
 }

@@ -57,7 +57,7 @@ hold.
 ## Index
 
 <!--SUMMARY:START-->
-27 repositories across 7 of 7 domains. Open a domain, then open a repository — the second level is where the evidence is. Repository names link straight to the code.
+29 repositories across 7 of 7 domains. Open a domain, then open a repository — the second level is where the evidence is. Repository names link straight to the code.
 <!--SUMMARY:END-->
 
 <!--INDEX:START-->
@@ -641,7 +641,7 @@ Independent evidence scorecard for CISA Secure by Design Pledge commitments: wha
 </details>
 
 <details id="domain-aisec">
-<summary><b>AI SECURITY</b> &nbsp;<sub>model supply chain / agent capability &nbsp;—&nbsp; 3 repositories</sub></summary>
+<summary><b>AI SECURITY</b> &nbsp;<sub>model supply chain / agent capability &nbsp;—&nbsp; 5 repositories</sub></summary>
 <a id="d-aisec"></a>
 
 <details id="repo-handler-aisec">
@@ -683,6 +683,32 @@ Reconstructs the authority chain behind AI-agent actions and verifies that deleg
 | | |
 | :-- | :-- |
 | **Stack** | `TypeScript` `CSS` `JavaScript` |
+| **Evidence** | CI |
+
+</details>
+
+<details id="repo-heliumwidget-aisec">
+<summary>&nbsp;<b><a href="https://github.com/het-P301204/HeliumWidget">HeliumWidget</a></b></summary>
+<a id="r-heliumwidget"></a>
+
+Know when your coding agent needs you, without watching it. A quiet glass pill for Claude Code, Codex, Antigravity, Gemini CLI, Cursor and Copilot. Windows and Linux, fully offline.
+
+| | |
+| :-- | :-- |
+| **Stack** | `Rust` `JavaScript` `TypeScript` |
+| **Evidence** | CI |
+
+</details>
+
+<details id="repo-arc-aisec">
+<summary>&nbsp;<b><a href="https://github.com/het-P301204/arc">arc</a></b></summary>
+<a id="r-arc"></a>
+
+A technical lead for Claude Code: decides if agents are worth it, isolates their work in Git worktrees, checks it itself, and merges only what passes and you approve. With a local dashboard.
+
+| | |
+| :-- | :-- |
+| **Stack** | `Python` `Mermaid` `JavaScript` |
 | **Evidence** | CI |
 
 </details>
@@ -730,11 +756,11 @@ done.
 **Latest commits across every repository**
 
 <!--ACTIVITY:START-->
-- `ecae4d9` **[ProtocolX](https://github.com/het-P301204/ProtocolX)** — Fix the two failing CI checks: compose override and gitleaks <sub>22d ago</sub>
-- `09f5805` **[ProtocolX](https://github.com/het-P301204/ProtocolX)** — Restore the executable bit on deploy/lab/smoke.sh <sub>22d ago</sub>
-- `b1f3860` **[ProtocolX](https://github.com/het-P301204/ProtocolX)** — ProtocolX 1.0.0: open-source TLS 1.3, QUIC, HTTP/3, ECH and encrypted DN <sub>22d ago</sub>
-- `3f1138c` **[LatticeZero](https://github.com/het-P301204/LatticeZero)** — Fix TLS lab crash at startup in its container <sub>24d ago</sub>
-- `5186c2b` **[LatticeZero](https://github.com/het-P301204/LatticeZero)** — Fix web Docker image build when public/ is empty <sub>24d ago</sub>
+- `b46b7f4` **[arc](https://github.com/het-P301204/arc)** — Install also when PowerShell 7 starts Windows PowerShell <sub>1h ago</sub>
+- `0a48119` **[arc](https://github.com/het-P301204/arc)** — Draw the flow in the README, show failed tests in full, run them in four <sub>2h ago</sub>
+- `a9ac9f3` **[arc](https://github.com/het-P301204/arc)** — ARC 0.1.0: a technical lead for Claude Code <sub>2h ago</sub>
+- `0b1b2d5` **[HeliumWidget](https://github.com/het-P301204/HeliumWidget)** — Keep the Linux test inside its own folder <sub>3h ago</sub>
+- `3544fe4` **[HeliumWidget](https://github.com/het-P301204/HeliumWidget)** — HeliumWidget 1.0.0 <sub>3h ago</sub>
 <!--ACTIVITY:END-->
 
 **The queue.** Anyone can add to it — the

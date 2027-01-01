@@ -538,7 +538,7 @@
       ]
     },
     {
-      "date": "31.12.2026",
+      "date": "01.01.2027",
       "short": "",
       "domains": [],
       "open": true
@@ -638,7 +638,7 @@
     "repo": "touchstone",
     "date": "29.12.2026"
   },
-  "synced": "2026-12-31",
+  "synced": "2027-01-01",
   "window": 28,
   "mobilePerDomain": 3
 }

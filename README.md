@@ -756,11 +756,11 @@ done.
 **Latest commits across every repository**
 
 <!--ACTIVITY:START-->
-- `b46b7f4` **[arc](https://github.com/het-P301204/arc)** — Install also when PowerShell 7 starts Windows PowerShell <sub>1h ago</sub>
-- `0a48119` **[arc](https://github.com/het-P301204/arc)** — Draw the flow in the README, show failed tests in full, run them in four <sub>2h ago</sub>
-- `a9ac9f3` **[arc](https://github.com/het-P301204/arc)** — ARC 0.1.0: a technical lead for Claude Code <sub>2h ago</sub>
-- `0b1b2d5` **[HeliumWidget](https://github.com/het-P301204/HeliumWidget)** — Keep the Linux test inside its own folder <sub>3h ago</sub>
-- `3544fe4` **[HeliumWidget](https://github.com/het-P301204/HeliumWidget)** — HeliumWidget 1.0.0 <sub>3h ago</sub>
+- `b46b7f4` **[arc](https://github.com/het-P301204/arc)** — Install also when PowerShell 7 starts Windows PowerShell <sub>15h ago</sub>
+- `0a48119` **[arc](https://github.com/het-P301204/arc)** — Draw the flow in the README, show failed tests in full, run them in four <sub>15h ago</sub>
+- `a9ac9f3` **[arc](https://github.com/het-P301204/arc)** — ARC 0.1.0: a technical lead for Claude Code <sub>15h ago</sub>
+- `0b1b2d5` **[HeliumWidget](https://github.com/het-P301204/HeliumWidget)** — Keep the Linux test inside its own folder <sub>16h ago</sub>
+- `3544fe4` **[HeliumWidget](https://github.com/het-P301204/HeliumWidget)** — HeliumWidget 1.0.0 <sub>16h ago</sub>
 <!--ACTIVITY:END-->
 
 **The queue.** Anyone can add to it — the

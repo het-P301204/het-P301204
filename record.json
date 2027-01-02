@@ -554,7 +554,7 @@
       ]
     },
     {
-      "date": "01.01.2027",
+      "date": "02.01.2027",
       "short": "",
       "domains": [],
       "open": true
@@ -651,10 +651,10 @@
   "testTotal": 4931,
   "slots": 31,
   "lastPush": {
-    "repo": "arc",
-    "date": "01.01.2027"
+    "repo": "regent",
+    "date": "02.01.2027"
   },
-  "synced": "2027-01-01",
+  "synced": "2027-01-02",
   "window": 28,
   "mobilePerDomain": 3
 }
